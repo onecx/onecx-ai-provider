@@ -13,6 +13,6 @@ dependencies:
   version: 0.2.0-rc.3
 - name: onecx-ai-provider-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.82
-digest: sha256:8d9daf2f1ec3c785dd4a12dd61d9e68ea15574e873c30fd7f256734974dd9505
-generated: "2026-12-04T15:40:50.910414346Z"
+  version: 0.0.0-rc.83
+digest: sha256:0bb1b2ed0c1ae9b43fbc8032aa5d197ab89a722c112428cbda67020577f64b69
+generated: "2026-12-07T11:51:34.291545145Z"
